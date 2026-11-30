@@ -9,7 +9,7 @@ Atualmente, estou a praticar **Manipulação de Strings** após concluir a base 
 - [x] Conceitos Básicos, Sintaxe e Estruturas Condicionais (`if`, `elif`, `else`)
 - [x] Indexação e Fatiamento de Strings (*Slicing*)
 - [x] Métodos de Limpeza e Formatação (`.strip()`, `.replace()`, `.title()`)
-- [ ] *Próximo passo: Estruturas de Repetição (Loops `while` e `for`)*
+- [ ] *Próximo passo: Listas e Tuplas*
 
 ---
 
